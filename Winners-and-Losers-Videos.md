@@ -52,6 +52,7 @@
 | ? | 11/15/2020 |  | Jared | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3490732514353052 |
 | ? | 11/15/2020 |  | Zach | | https://www.facebook.com/zach.specht.7/videos/10218976335024581 |
 | ? | 11/22/2020 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3509382209154749 |
+| 11 | 11/28/2020 |  | Caleb | | https://www.youtube.com/watch?v=zsD-Lwuj1xU&ab_channel=CalebNelson |
 | ? | 12/6/2020 |  | Andrew | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3546158675477102 |
 | ? | 12/12/2020 |  | Jordan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3562674040492232 |
 
