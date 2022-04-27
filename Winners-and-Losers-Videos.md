@@ -69,8 +69,11 @@
 | ? | 10/6/2019 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2496680363758277 |
 | ? | 10/9/2019 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2502785233147790 |
 | ? | 10/20/2019 |  | Phil | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2525562797536700 |
+| 6 | 10/20/2019 |  | Caleb | | https://www.youtube.com/watch?v=mGQCPGFSpeU |
+| ? | 11/3/2019 |  | Jared | skipped a video for sex | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2556123787813934 |
 | ? | 11/10/2019 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2570590816367231 |
 | ? | 11/11/2019 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2573112149448431 |
+| 10 | 11/16/2019 | W | Caleb | | https://www.youtube.com/watch?v=n911yg4CgOw |
 | ? | 11/17/2019 |  | Jordan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2586340868125559 |
 | ? | 11/24/2019 |  | Tim | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2602315056528140 |
 | ? | 11/24/2019 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2602312839861695 |
