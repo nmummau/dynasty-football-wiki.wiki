@@ -36,8 +36,10 @@
 # 2020/2021
 | Week | Date | W/L | Person | Video Description | Video Link | 
 | -- | -- | -- | -- | -- | -- |
-| ? | 9/20/2020 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3331757456917226 |
-| ? | 9/27/2020 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3352637381495900 |
+| 1 | 9/20/2020 | L | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3331757456917226 |
+| 1 | | W | Jordan | 148.46 | |
+| 2 | 9/27/2020 | W | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3352637381495900 |
+| 2 | | L | Zach | 123.62 | |
 | ? | 10/4/2020 |  | Tim | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3374362325990072 |
 | ? | 10/11/2020 |  | Zach | | https://www.facebook.com/zach.specht.7/videos/10218761851702632 |
 | ? | 10/17/2020 |  | Andrew | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3413163065443331 |
