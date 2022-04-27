@@ -14,6 +14,7 @@
 | 3 | | W | Caleb | 156.12 |  |
 | 4 | | W | Zach | 155.72 |  |
 | 4 | | L | Caleb | 89.32 |  |
+|   | | L | Caleb | Bamboo Cleanup, first to worst| https://www.youtube.com/watch?v=tNRFuotC3bc&ab_channel=CalebNelson |
 | 5 | 10/15/2021 | W | Phil | Nerdy podcast | https://www.facebook.com/phillip.c.miller/videos/636439150734449 |
 | 5 | | L | Jordan | 103.30 | |
 | 6 | | W | Jordan | 154.14  | |
