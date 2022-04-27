@@ -1,11 +1,18 @@
-# 2021
-| ? | 12/12/2018 |  | Name | | link |
-
 | Week | Date | W/L | Person | Video Description | Video Link | 
 | -- | -- | -- | -- | -- | -- |
-| ? | 12/12/2018 |  | Name | | link |
-| ? | 12/12/2018 |  | Name | | link |
-| ? | 12/12/2018 |  | Name | | link |
+| ? | 9/16/2018 |  | Zach | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1872826629476990/ |
+| ? | 9/11/2018 |  | Phil | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1866424280117225/ |
+| ? | 8/27/2018 |  | Jared | | https://www.facebook.com/jrisser20/videos/10156713210318336/ |
+| ? | 8/23/2018 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1841937309232589/ |
+| ? | 9/28/2018 |  | Jordan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1888577774568542/ |
+| ? | 9/25/2018 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1884903818269271/ |
+| ? | 9/22/2018 | W | Jordan | Chopping wood with flip flops | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1881067821986204/ |
+| ? | 9/21/2018 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1879437282149258/ |
+| ? | 9/20/2018 |  | Jared | COMMISH POWER RANKINGS | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1878583955567924/ |
+| ? | 10/20/2018 |  | Zach | | https://www.facebook.com/zach.specht.7/videos/10213253229830528/ |
+| ? | 10/9/2018 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1902583056501347/ |
+| ? | 10/6/2018 |  | Jordan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1899300776829575/ |
+| ? | 10/3/2018 |  | Andrew | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1894099764016343/ |
 | ? | 10/21/2018 |  | Jared | COMMISSIONER VIDEO | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1918646978228288/ |
 | ? | 11/1/2018 |  | Neal | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1937691959657123/ |
 | ? | 11/1/2018 |  | Brett | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/1937638872995765/ |
