@@ -44,6 +44,7 @@
 | ? | 10/4/2020 |  | Tim | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3374362325990072 |
 | ? | 10/11/2020 |  | Zach | | https://www.facebook.com/zach.specht.7/videos/10218761851702632 |
 | ? | 10/17/2020 |  | Andrew | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3413163065443331 |
+| 5 | 10/17/2020 |  | Caleb | | https://www.youtube.com/watch?v=WhZJopGJz6g |
 | ? | 10/26/2020 |  | Zach | | https://www.facebook.com/zach.specht.7/videos/10218856448187485 |
 | ? | 10/31/2020 |  | Brett | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3450561481703489 |
 | ? | 10/31/2020 |  | Tim | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3450157488410555 |
