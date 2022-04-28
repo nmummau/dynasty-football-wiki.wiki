@@ -1,8 +1,3 @@
-# 2022/2023
-| Week | Date | W/L | Person | Video Description | Video Link | 
-| -- | -- | -- | -- | -- | -- |
-| | | | | |  |
-
 # 2021/2022
 | Week | Date | W/L | Person | Video Description | Video Link | 
 | -- | -- | -- | -- | -- | -- |
