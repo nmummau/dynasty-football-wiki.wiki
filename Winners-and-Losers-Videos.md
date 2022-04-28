@@ -61,6 +61,7 @@
 | Week | Date | W/L | Person | Video Description | Video Link | 
 | -- | -- | -- | -- | -- | -- |
 | ? | 9/8/2020 | na | Zach | pretty sure not a w/l video | https://www.facebook.com/groups/JaredandtheTragQueen/posts/3295127297246909 |
+| 1 | 9/15/2020 | L | Caleb |  | https://www.youtube.com/watch?v=Sb-Wp_krrus |
 | ? | 9/20/2019 |  | Brett | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2458684574224523 |
 | ? | 9/23/2019 |  | Ethan | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2465212306905083 |
 | ? | 9/24/2019 |  | Andrew | | https://www.facebook.com/groups/JaredandtheTragQueen/posts/2467067440052903 |
