@@ -3,14 +3,25 @@ On the right hand side you can navigate the pages that currently exist on the wi
 
 ### Dynasty Record Book
 |  | 🏆 | 💩 |
-| --   | --     | --    |
-| 2021 | Andrew | Jared |
-| 2020 | Zach | Neal |
-| 2019 | Zach | Neal |
+| -- | -- | -- |
+| _Sleeper_ | | |
+| 2022-2023 | Caleb | Neal |
+| 2021-2022 | Andrew | Jared |
+| 2020-2021 | Zach | Neal |
+| 2019-2020 | Zach | Neal |
+| _ESPN_ | | |
 
 ### Buy-in
-💸 $35 
+💸 $25 
 Pay this to the commissioner. It's up to the commissioner to tax collect.
+
+### Payouts
+Assuming $25 buy in, here are the payouts.
+| Place | Percentage | Payout |
+| -- | -- | -- |
+| 1st | 10% | $25 |
+| 2nd | 30% | $75 |
+| 3rd | 60% | $150 |
 
 ### Communities 
 - [Sleeper](https://sleeper.com/leagues/697470388501848064/)
